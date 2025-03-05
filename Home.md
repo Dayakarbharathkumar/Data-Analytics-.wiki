@@ -11,7 +11,7 @@ STEP-4 : FOR EACH LAB THERE NEED 2 CREDITS SO FOLLOW THE QWIKLABS STEPS BELOW AN
 ------------------------------------------------------------------------------------------------------
 # **01  Introduction to Data Analytics in Google Cloud**
 ## The role of a cloud data analyst
-### Navigate Big Query
+> > > ### Navigate Big Query
 **1. start the lab with 2 credits**\
 **2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
 ![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
@@ -39,7 +39,7 @@ sudo chmod +x quicklab.sh
 
 # **02 Data Management and Storage in the Cloud**
 ## Introduction to data management and storage in the cloud
-### Explore flat and nested data types in Big Query
+> > > ### Explore flat and nested data types in Big Query
 **1. start the lab with 2 credits**\
 **2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
 ![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
@@ -62,9 +62,9 @@ sudo chmod +x techcps.sh
 ![image](https://github.com/user-attachments/assets/e728cba6-3521-4757-b21d-5499846f48a7)\
 **9. End the lab**
 ------------------------------------------------------------------------------------------------------------------------------------
-========================================================================
+=====================================================
 ------------------------------------------------------------------------------------------------------------------------------------
-### Identify different batch and streaming data sources
+> > > ### Identify different batch and streaming data sources
 **1. start the lab with 2 credits**\
 **2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
 ![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
@@ -127,9 +127,9 @@ ORDER BY added_at_minute DESC;
 **20. check the progress given below and answer the questions if given**\
 **21. End the lab**
 ------------------------------------------------------------------------------------------------------------------------------------
-========================================================================
+=====================================================
 ------------------------------------------------------------------------------------------------------------------------------------
-### Explore a lakehouse
+> > > ### Explore a lakehouse
 **1. start the lab with 2 credits**\
 **2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
 ![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
@@ -152,8 +152,152 @@ sudo chmod +x techcps.sh
 ![image](https://github.com/user-attachments/assets/e728cba6-3521-4757-b21d-5499846f48a7)\
 **9. End the lab**
 ------------------------------------------------------------------------------------------------------------------------------------
-========================================================================
+=====================================================
 ------------------------------------------------------------------------------------------------------------------------------------
+> > > ### Navigate Dataplex
+**1. start the lab with 2 credits**\
+**2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
+![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
+**3. after sign in you will see the google cloud shell on the desktop**\
+![image](https://github.com/user-attachments/assets/3459601e-2851-43b9-9c1e-14190073b7c8)\
+**4. click on the "Navigation menu" on the top left corner**\
+![image](https://github.com/user-attachments/assets/afcd7330-0587-47a1-ac62-938cc2fa2d21)\
+**5. click on BigQuery and expand the page**\
+![image](https://github.com/user-attachments/assets/bc7074d8-951a-4f88-b2ca-139237eef8e0)\
+**6. on the left side there will be 'Explore' option click on '+Add' symbol in that you will come across 'Analytics Hub' in the additional sources**\
+![image](https://github.com/user-attachments/assets/50b0b6e7-37c3-4b24-bca2-29f69c948745)\
+**7. in the search bar type 'GHCN Daily' and subscribe the  GHCN Daily and click save**\
+**8. on the top right corner you will find the "Activate cloud shell" click on it**\
+![image](https://github.com/user-attachments/assets/9f2f61ea-41a8-4d7f-9128-928dfb8a441a)\
+**9. expand the cloud shell and it will be like this**\
+![image](https://github.com/user-attachments/assets/91f0b062-39d8-4879-80cb-004c30eb69c5)\
+**10. now copy and paste the following code given below and click enter**
+````
+curl -LO raw.githubusercontent.com/quiccklabs/Labs_solutions/refs/heads/master/Navigate%20Dataplex/quicklab.sh
+sudo chmod +x quicklab.sh
+./quicklab.sh
+````
+**11. after that check the progress**\
+![image](https://github.com/user-attachments/assets/bfc79756-d69e-4724-a5e8-831784157ca0)\
+![image](https://github.com/user-attachments/assets/933e70bf-2c19-4391-ae09-0f1a4d3deb6a)\
+**12. check the progress given below and answer the questions if given**\
+![image](https://github.com/user-attachments/assets/e728cba6-3521-4757-b21d-5499846f48a7)\
+**13. End the lab**
+------------------------------------------------------------------------------------------------------------------------------------
+=====================================================
+------------------------------------------------------------------------------------------------------------------------------------
+> > > ### Compare data analytics with BigQuery and Dataproc
+**1. start the lab with 2 credits**\
+**2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
+![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
+**3. after sign in you will see the google cloud shell on the desktop**\
+![image](https://github.com/user-attachments/assets/3459601e-2851-43b9-9c1e-14190073b7c8)\
+**4. in the search list type 'Dataproc'**\
+**5. in the clusters click on my_clusters**\
+**6. click on web interface**\
+![image](https://github.com/user-attachments/assets/51fd892b-789e-42ab-bd8b-d822895f34ba)\
+**7. Under the Component gateway section, click the 'JupyterLab' link.**\
+**8. click on C2M4-1 Combine and Export.ipynb file**\
+![image](https://github.com/user-attachments/assets/879ad013-4374-4de1-8106-8510ac083e10)\
+**9. click on the code and click on run button continuously until all the codes are executed one after one**\
+![image](https://github.com/user-attachments/assets/82bc244c-eeb7-47f5-a1d7-930145c5bb2b)\
+**10. return to normal labs and click on Navigation menu, click BigQuery > Studio and it will be like this**\
+![image](https://github.com/user-attachments/assets/74bf0b45-ba8a-4fc6-a589-106160cce8ac)\
+**11. click the arrow and click on thelook_gcda**\
+**12. click on +add untitled query and copy the below code and run the program**
+````
+LOAD DATA OVERWRITE thelook_gcda.product_returns_to_store
+FROM FILES (
+format="PARQUET",
+uris=["gs://"PROJECT_ID"/store_returns_output/store_returns.parquet/*.parquet"]
+) ;
+````
+**13. in the thelook_gcda click on product_returns_to_store**\
+**14. add another untitled query and copy and paste the code below and run the program**
+````
+SELECT count(*)
+FROM thelook_gcda.product_returns_to_store;
+````
+**15. add another untitled query and copy and paste the code below and run the program**
+````
+SELECT
+substring(CAST(status_date AS STRING), 1, 7) as year_month,
+return_status,
+count(order_id) as order_count
+FROM thelook_gcda.product_returns_to_store
+GROUP BY year_month, return_status;
+````
+**16. Return to the JupyterLab tab in your browser.**\
+**17. Double click the C2M4-2 Query Store Data with Spark SQL.ipynb file**\
+![image](https://github.com/user-attachments/assets/2ab889d8-8cc7-4a4b-8e28-97ddcaaaab47)\
+**18. click on the code and click on run button continuously until all the codes are executed one after one**\
+**19. after that check the progress**\
+![image](https://github.com/user-attachments/assets/cf35a6da-497e-4bf6-afc8-3ab5525ae1e9)\
+![image](https://github.com/user-attachments/assets/933e70bf-2c19-4391-ae09-0f1a4d3deb6a)\
+**20. check the progress given below and answer the questions if given**\
+![image](https://github.com/user-attachments/assets/e728cba6-3521-4757-b21d-5499846f48a7)\
+**21. End the lab**
+------------------------------------------------------------------------------------------------------------------------------------
+=====================================================
+------------------------------------------------------------------------------------------------------------------------------------
+> > > ### Manage a partitioned table in BigQuery
+**1. start the lab with 2 credits**\
+**2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
+![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
+**3. after sign in you will see the google cloud shell on the desktop**\
+![image](https://github.com/user-attachments/assets/3459601e-2851-43b9-9c1e-14190073b7c8)\
+**4. click on the "Navigation menu" on the top left corner**\
+![image](https://github.com/user-attachments/assets/afcd7330-0587-47a1-ac62-938cc2fa2d21)\
+**5. click on BigQuery and expand the page**\
+![image](https://github.com/user-attachments/assets/bc7074d8-951a-4f88-b2ca-139237eef8e0)\
+**6. click the arrow and click on thelook_gcda**\
+**7. click on taxi_trips**\
+![image](https://github.com/user-attachments/assets/5817ce09-9884-4d6f-b838-eef628f01e27)\
+**8. open a new untitled query copy and paste the code given below and run the program**\
+````
+SELECT * FROM `thelook_gcda.taxi_trips`LIMIT 10;
+````
+**9. click on more and click on query settings**\
+![image](https://github.com/user-attachments/assets/8f5ed7c5-f829-49dd-b254-1ed699f0fce6)\
+**10. untick the use cached result and save the query**\
+![image](https://github.com/user-attachments/assets/66463778-818f-4619-878e-e8414f5551d1)\
+**11. replace the code with the code given below and run the file again**
+````
+SELECT * FROM `thelook_gcda.taxi_trips`
+order by pickup_datetime DESC
+LIMIT 100;
+````
+**12. replace the code with the code given below and run the file again**
+````
+SELECT * FROM `thelook_gcda.taxi_trips`
+WHERE pickup_datetime > '2022-11-01' order by pickup_datetime ASC;
+````
+**13. replace the code with the code given below and run the file again**
+````
+SELECT * FROM `thelook_gcda.taxi_trips`
+WHERE pickup_datetime > '1900-01-01' order by pickup_datetime ASC
+LIMIT 100;
+````
+**19. after that check the progress**\
+![image](https://github.com/user-attachments/assets/34be7828-54f8-4463-8b3e-e4d90980dfb7)\
+![image](https://github.com/user-attachments/assets/933e70bf-2c19-4391-ae09-0f1a4d3deb6a)\
+**20. check the progress given below and answer the questions if given**\
+![image](https://github.com/user-attachments/assets/e728cba6-3521-4757-b21d-5499846f48a7)\
+**21. End the lab**
+
+***
+
+# **03 Data Transformation in the Cloud**
+## **Introduction to data transformation in the cloud**
+> > > ### **Practice transformation methods**
+**1. start the lab with 2 credits**\
+**2. now on the left side you will get the login details like: E-mail ID, Password login using them**\
+![image](https://github.com/user-attachments/assets/6e4c1488-3594-49a6-b592-7b9f88aba614)\
+**3. after sign in you will see the google cloud shell on the desktop**\
+![image](https://github.com/user-attachments/assets/3459601e-2851-43b9-9c1e-14190073b7c8)\
+
+
+
 
 
 
